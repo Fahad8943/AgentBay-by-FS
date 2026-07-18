@@ -166,6 +166,12 @@ This system operates locally. To upgrade to an external cloud database structure
 [Tailwind 4](https://img.shields.io/badge/TailwindCSS-4-lightblue.svg)
 
 ---
+## Here are some screenshots
+![alt text](<Screenshot 2026-07-18 190424.png>)
+
+![alt text](<Screenshot 2026-07-18 190529.png>)
+
+![alt text](<Screenshot 2026-07-18 190554.png>)
 ## 📄 Licensing
 
 Distributed under the MIT License. See `LICENSE` for further details.
